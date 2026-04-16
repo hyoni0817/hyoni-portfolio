@@ -17,6 +17,10 @@ const projects = [
     role: '기획 · 디자인 · 프론트엔드 · 백엔드 개발',
     stack: ['Next.js', 'React', 'TypeScript', 'React Query', 'Tailwind CSS', 'Storybook', 'Chart.js'],
     introduction: '',
+    repository: {
+      label: 'GitHub 바로가기',
+      url: 'https://github.com/hyoni0817/health-log',
+    },
     progress: [
       'App Router 환경에서 가독성과 유지보수성을 높이기 위해 FSD(Feature Sliced Design) 구조를 설계하고 적용',
       '스타일링 및 백엔드 인프라 구축 비용을 최소화하여 비즈니스 로직 및 UX 고도화에 집중',
@@ -306,6 +310,30 @@ const ProjectSection = () => {
                     <p className="break-words font-(family-name:--font-seoul-namsan) text-base leading-7 text-[#5B5348] sm:break-keep">
                       {project.period} | {project.members} | {project.role}
                     </p>
+                    <div className="pt-1">
+                      <a
+                        href={project.repository.url}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex items-center gap-2 rounded-full bg-[#171717] px-4 py-2.5 font-(family-name:--font-seoul-namsan) text-sm text-white transition hover:bg-[#2A2A2A]"
+                      >
+                        <span>GitHub</span>
+                        <svg
+                          aria-hidden="true"
+                          viewBox="0 0 24 24"
+                          className="h-4 w-4 shrink-0"
+                          fill="none"
+                          stroke="currentColor"
+                          strokeWidth="1.8"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                        >
+                          <path d="M14 5H19V10" />
+                          <path d="M10 14L19 5" />
+                          <path d="M19 14V19H5V5H10" />
+                        </svg>
+                      </a>
+                    </div>
                   </div>
 
                   <div className="mt-6 grid gap-6">

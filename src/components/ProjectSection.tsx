@@ -14,7 +14,7 @@ const projects = [
     name: 'Health Log',
     period: '2025.05 - 진행중',
     members: '개인 프로젝트',
-    role: '기획 · 디자인 · 프론트엔드 · 백엔드 개발',
+    role: '기획 · 디자인 · 프론트엔드 · 백엔드 개발 담당',
     stack: ['Next.js', 'React', 'TypeScript', 'React Query', 'Tailwind CSS', 'Storybook', 'Chart.js'],
     introduction: '',
     repository: {
@@ -129,33 +129,33 @@ const ProjectSection = () => {
             >
               <div className="grid gap-0 xl:grid-cols-[minmax(0,1.02fr)_minmax(0,0.98fr)]">
                 <div
-                  className={`relative min-h-[320px] border-b border-black/8 bg-gradient-to-br ${project.accent} p-5 sm:p-7 xl:min-h-full xl:border-r xl:border-b-0`}
+                  className={`relative min-h-[320px] border-b border-black/8 bg-gradient-to-br ${project.accent} p-4 sm:p-7 xl:min-h-full xl:border-r xl:border-b-0 max-[380px]:p-3.5`}
                 >
-                  <div className="mb-4 flex items-center justify-between gap-4">
-                    <div>
-                      <p className="font-(family-name:--font-seoul-namsan) text-[11px] uppercase tracking-[0.3em] text-[#7A736A]">
+                  <div className="mb-4 flex items-center justify-between gap-3 max-[380px]:items-start">
+                    <div className="min-w-0">
+                      <p className="font-(family-name:--font-seoul-namsan) text-[10px] uppercase tracking-[0.24em] text-[#7A736A] min-[381px]:text-[11px] min-[381px]:tracking-[0.3em]">
                         Desktop Showcase
                       </p>
                     </div>
-                    <div className="rounded-full border border-black/10 bg-white/70 px-3 py-2 font-(family-name:--font-seoul-namsan) text-xs text-[#5D564D] backdrop-blur">
+                    <div className="shrink-0 rounded-full border border-black/10 bg-white/70 px-2.5 py-1.5 font-(family-name:--font-seoul-namsan) text-[11px] text-[#5D564D] backdrop-blur min-[381px]:px-3 min-[381px]:py-2 min-[381px]:text-xs">
                       {String(currentSlide + 1).padStart(2, '0')} / {String(project.slides.length).padStart(2, '0')}
                     </div>
                   </div>
 
-                  <div className="rounded-[34px] border border-black/10 bg-[linear-gradient(180deg,rgba(255,255,255,0.84),rgba(255,255,255,0.58))] p-4 shadow-[0_24px_70px_rgba(26,26,26,0.12)] sm:p-5">
-                    <div className="rounded-[30px] bg-[#ECE4D8] p-3 sm:p-4">
+                  <div className="rounded-[30px] border border-black/10 bg-[linear-gradient(180deg,rgba(255,255,255,0.84),rgba(255,255,255,0.58))] p-3 shadow-[0_24px_70px_rgba(26,26,26,0.12)] sm:rounded-[34px] sm:p-5">
+                    <div className="rounded-[24px] bg-[#ECE4D8] p-2.5 sm:rounded-[30px] sm:p-4">
                       <div className="mx-auto max-w-[720px]">
-                        <div className="rounded-[26px] border border-[#171717]/10 bg-[#FFFDF8] p-3 shadow-[0_26px_60px_rgba(0,0,0,0.14)]">
-                          <div className="mb-3 flex items-center justify-between rounded-[18px] bg-[#F4EFE6] px-4 py-3">
+                        <div className="rounded-[22px] border border-[#171717]/10 bg-[#FFFDF8] p-2.5 shadow-[0_26px_60px_rgba(0,0,0,0.14)] sm:rounded-[26px] sm:p-3">
+                          <div className="mb-3 flex items-center justify-between rounded-[16px] bg-[#F4EFE6] px-3 py-2.5 sm:rounded-[18px] sm:px-4 sm:py-3">
                             <div className="flex items-center gap-2">
-                              <span className="h-3 w-3 rounded-full bg-[#FF8F7D]" />
-                              <span className="h-3 w-3 rounded-full bg-[#FFD76A]" />
-                              <span className="h-3 w-3 rounded-full bg-[#7CD992]" />
+                              <span className="h-2.5 w-2.5 rounded-full bg-[#FF8F7D] sm:h-3 sm:w-3" />
+                              <span className="h-2.5 w-2.5 rounded-full bg-[#FFD76A] sm:h-3 sm:w-3" />
+                              <span className="h-2.5 w-2.5 rounded-full bg-[#7CD992] sm:h-3 sm:w-3" />
                             </div>
                             {/* <div className="hidden min-w-[220px] rounded-full bg-white px-4 py-2 text-center font-(family-name:--font-seoul-namsan) text-xs text-[#7B746B] sm:block">
                               www.{project.name.toLowerCase().replace(/\s+/g, '-')}.preview
                             </div> */}
-                            <div className="rounded-full border border-black/8 bg-white px-3 py-2 font-(family-name:--font-seoul-namsan) text-xs text-[#5D564D]">
+                            <div className="rounded-full border border-black/8 bg-white px-2.5 py-1.5 font-(family-name:--font-seoul-namsan) text-[11px] text-[#5D564D] sm:px-3 sm:py-2 sm:text-xs">
                               Desktop
                             </div>
                           </div>
@@ -169,7 +169,7 @@ const ProjectSection = () => {
                               sizes="(max-width: 1279px) 100vw, 50vw"
                             />
 
-                            <div className="absolute left-4 top-4 rounded-full border border-white/20 bg-black/20 px-3 py-2 font-(family-name:--font-seoul-namsan) text-xs text-white backdrop-blur">
+                            <div className="absolute left-3 top-3 rounded-full border border-white/20 bg-black/20 px-2.5 py-1.5 font-(family-name:--font-seoul-namsan) text-[11px] text-white backdrop-blur sm:left-4 sm:top-4 sm:px-3 sm:py-2 sm:text-xs">
                               Screen {String(currentSlide + 1).padStart(2, '0')}
                             </div>
                             <button
@@ -213,19 +213,19 @@ const ProjectSection = () => {
                           </div>
                         </div>
 
-                        <div className="mx-auto h-5 w-[32%] min-w-[140px] rounded-b-[16px] bg-[#D3C9BC]" />
-                        <div className="mx-auto h-3 w-[46%] min-w-[220px] rounded-full bg-[#C5BBAD]/70 blur-[1px]" />
+                        <div className="mx-auto h-4 w-[32%] min-w-[100px] rounded-b-[14px] bg-[#D3C9BC] sm:h-5 sm:min-w-[140px] sm:rounded-b-[16px]" />
+                        <div className="mx-auto h-2.5 w-[46%] min-w-[140px] rounded-full bg-[#C5BBAD]/70 blur-[1px] sm:h-3 sm:min-w-[220px]" />
                       </div>
                     </div>
 
-                    <div className="mt-4 rounded-[24px] border border-black/8 bg-[#FBF8F2] p-4 sm:p-5">
-                      <div className="mx-auto flex w-full max-w-[720px] items-center justify-between gap-3 overflow-hidden">
-                        <div className="flex items-center gap-2 xl:hidden">
+                    <div className="mt-4 rounded-[22px] border border-black/8 bg-[#FBF8F2] p-3 sm:rounded-[24px] sm:p-5">
+                      <div className="mx-auto flex w-full max-w-[720px] flex-col gap-3 overflow-hidden min-[381px]:items-center min-[381px]:justify-between xl:flex-row">
+                        <div className="flex items-center gap-2 self-start xl:hidden">
                           <button
                             type="button"
                             aria-label={`${project.name} 이전 슬라이드`}
                             onClick={() => moveSlide(project.name, -1, project.slides.length)}
-                            className="flex h-10 w-10 items-center justify-center rounded-full border border-[#171717]/10 bg-white text-[#171717] transition hover:bg-[#F4EFE5]"
+                            className="flex h-9 w-9 items-center justify-center rounded-full border border-[#171717]/10 bg-white text-[#171717] transition hover:bg-[#F4EFE5] min-[381px]:h-10 min-[381px]:w-10"
                           >
                             <svg
                               aria-hidden="true"
@@ -244,7 +244,7 @@ const ProjectSection = () => {
                             type="button"
                             aria-label={`${project.name} 다음 슬라이드`}
                             onClick={() => moveSlide(project.name, 1, project.slides.length)}
-                            className="flex h-10 w-10 items-center justify-center rounded-full border border-[#171717]/10 bg-white text-[#171717] transition hover:bg-[#F4EFE5]"
+                            className="flex h-9 w-9 items-center justify-center rounded-full border border-[#171717]/10 bg-white text-[#171717] transition hover:bg-[#F4EFE5] min-[381px]:h-10 min-[381px]:w-10"
                           >
                             <svg
                               aria-hidden="true"
@@ -261,33 +261,33 @@ const ProjectSection = () => {
                           </button>
                         </div>
 
-                        <div className="grid min-w-0 flex-1 gap-2 sm:grid-cols-2">
+                        <div className="grid min-w-0 w-full flex-1 gap-2 sm:grid-cols-2">
                           {project.slides.map((slide, slideIndex) => (
                             <button
                               key={slide}
                               type="button"
                               aria-label={`${project.name} slide ${slideIndex + 1} 보기`}
                               onClick={() => selectSlide(project.name, slideIndex)}
-                              className={`flex items-center gap-3 rounded-[18px] border px-3 py-3 text-left transition ${
+                              className={`flex min-w-0 items-center gap-2.5 rounded-[16px] border px-2.5 py-2.5 text-left transition min-[381px]:gap-3 min-[381px]:rounded-[18px] min-[381px]:px-3 min-[381px]:py-3 ${
                                 slideIndex === currentSlide
                                   ? 'border-[#171717]/16 bg-white shadow-[0_10px_24px_rgba(0,0,0,0.06)]'
                                   : 'border-transparent bg-white/55 hover:border-[#171717]/10 hover:bg-white'
                               }`}
                             >
-                              <span className="relative h-14 w-20 shrink-0 overflow-hidden rounded-[12px] border border-black/6 bg-[#F2EEE6]">
+                              <span className="relative h-12 w-16 shrink-0 overflow-hidden rounded-[10px] border border-black/6 bg-[#F2EEE6] min-[381px]:h-14 min-[381px]:w-20 min-[381px]:rounded-[12px]">
                                 <Image
                                   src={slide}
                                   alt={`${project.name} thumbnail ${slideIndex + 1}`}
                                   fill
                                   className="object-cover object-top"
-                                  sizes="80px"
+                                  sizes="(max-width: 380px) 64px, 80px"
                                 />
                               </span>
                               <span className="min-w-0">
-                                <span className="block font-(family-name:--font-seoul-namsan) text-[11px] uppercase tracking-[0.24em] text-[#8A7F72]">
+                                <span className="block font-(family-name:--font-seoul-namsan) text-[10px] uppercase tracking-[0.2em] text-[#8A7F72] min-[381px]:text-[11px] min-[381px]:tracking-[0.24em]">
                                   Screen {String(slideIndex + 1).padStart(2, '0')}
                                 </span>
-                                <span className="mt-1 block break-words font-(family-name:--font-seoul-namsan) text-sm text-[#433D35]">
+                                <span className="mt-1 block break-words font-(family-name:--font-seoul-namsan) text-[13px] leading-5 text-[#433D35] min-[381px]:text-sm">
                                   {slideIndex === 0 ? '메인 화면' : '상세 화면'}
                                 </span>
                               </span>
@@ -301,14 +301,18 @@ const ProjectSection = () => {
 
                 <div className="min-w-0 px-6 py-7 sm:px-8 sm:py-8">
                   <div className="flex flex-col gap-3 border-b border-black/8 pb-6">
-                    <p className="font-(family-name:--font-seoul-namsan) text-[11px] uppercase tracking-[0.3em] text-[#8A7F72]">
+                    <p className={`${notoSansKr.className} text-[11px] uppercase tracking-[0.3em] text-[#8A7F72]`}>
                       Project Overview
                     </p>
                     <h3 className="font-(family-name:--font-seoul-namsan) text-[18px] font-bold leading-8 tracking-[0.02em] text-[#171717] sm:text-[22px]">
                       {project.name}
                     </h3>
-                    <p className="break-words font-(family-name:--font-seoul-namsan) text-base leading-7 text-[#5B5348] sm:break-keep">
-                      {project.period} | {project.members} | {project.role}
+                    <p className={`${notoSansKr.className} break-words text-base leading-7 text-[#5B5348] sm:break-keep`}>
+                      <span>{project.period}</span>
+                      <span>{' | '}</span>
+                      <span>{project.members}</span>
+                      <br />
+                      <span>{project.role} 담당</span>
                     </p>
                     <div className="pt-1">
                       <a
@@ -338,7 +342,7 @@ const ProjectSection = () => {
 
                   <div className="mt-6 grid gap-6">
                     <div>
-                      <p className="font-(family-name:--font-seoul-namsan) text-[12px] uppercase tracking-[0.32em] text-[#8A7F72]">
+                      <p className={`${notoSansKr.className} text-[12px] tracking-[0.02em] text-[#8A7F72]`}>
                         주요 기술
                       </p>
                       <div className="mt-3 flex flex-wrap gap-2.5">
@@ -354,12 +358,15 @@ const ProjectSection = () => {
                     </div>
 
                     <div>
-                      <p className="font-(family-name:--font-seoul-namsan) text-[12px] uppercase tracking-[0.32em] text-[#8A7F72]">
+                      <p className={`${notoSansKr.className} text-[12px] tracking-[0.02em] text-[#8A7F72]`}>
                         주요 설계 결정 및 구현 포인트
                       </p>
                       <ul className="mt-3 space-y-3">
                         {project.progress.map((item) => (
-                          <li key={item} className={`${notoSansKr.className} flex min-w-0 gap-3 break-words text-base leading-7 text-[#423C34] sm:break-keep`}>
+                          <li
+                            key={item}
+                            className={`${notoSansKr.className} flex min-w-0 gap-3 break-words text-base leading-7 text-[#423C34] sm:break-keep`}
+                          >
                             <span className="mt-[11px] h-2 w-2 shrink-0 rounded-full bg-[#8FABD4]" />
                             <span className="min-w-0">{item}</span>
                           </li>
@@ -371,11 +378,13 @@ const ProjectSection = () => {
               </div>
 
               <div className="border-t border-black/8 bg-[#F7F1E7] px-6 py-7 sm:px-8 sm:py-8">
-                <p className="font-(family-name:--font-seoul-namsan) text-[12px] uppercase tracking-[0.32em] text-[#8A7F72]">
+                <p className={`${notoSansKr.className} text-[12px] tracking-[0.02em] text-[#8A7F72]`}>
                   주요 문제 해결
                 </p>
                 {typeof project.solution === 'string' ? (
-                  <p className={`${notoSansKr.className} mt-3 max-w-[960px] break-words text-base leading-7 text-[#423C34] sm:break-keep`}>
+                  <p
+                    className={`${notoSansKr.className} mt-3 max-w-[960px] break-words text-base leading-7 text-[#423C34] sm:break-keep`}
+                  >
                     {project.solution}
                   </p>
                 ) : (
@@ -384,7 +393,9 @@ const ProjectSection = () => {
                       <p className="font-(family-name:--font-seoul-namsan) text-[11px] uppercase tracking-[0.3em] text-[#8A7F72]">
                         Key Resolution
                       </p>
-                      <p className={`${notoSansKr.className} mt-3 max-w-[880px] break-words text-[20px] font-bold leading-8 text-[#171717] sm:break-keep`}>
+                      <p
+                        className={`${notoSansKr.className} mt-3 max-w-[880px] break-words text-[20px] font-bold leading-8 text-[#171717] sm:break-keep`}
+                      >
                         {project.solution.headline}
                       </p>
                     </div>
@@ -403,7 +414,9 @@ const ProjectSection = () => {
                             {section.items.map((item) => (
                               <li key={item} className="flex min-w-0 items-start gap-3 text-[#423C34]">
                                 <span className="mt-[10px] h-1.5 w-1.5 shrink-0 rounded-full bg-[#8FABD4]" />
-                                <span className={`${notoSansKr.className} min-w-0 break-words text-base leading-7 sm:break-keep`}>
+                                <span
+                                  className={`${notoSansKr.className} min-w-0 break-words text-base leading-7 sm:break-keep`}
+                                >
                                   {item}
                                 </span>
                               </li>

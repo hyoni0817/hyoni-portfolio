@@ -45,7 +45,7 @@ const IntroductionSection = () => {
           </div>
         </div>
         <div
-          className="min-w-0 shrink break-keep lg:w-[500px]"
+          className="min-w-0 shrink break-keep lg:w-[500px] text-(--foreground)"
           style={{ fontFamily: 'var(--font-noto-sans-kr), sans-serif' }}
         >
           <p className="pb-4 text-[18px] font-bold">나무가 아닌 숲을 보며, 비즈니스와 함께 호흡하는 개발자</p>
